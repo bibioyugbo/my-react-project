@@ -16,12 +16,12 @@ const ItemList = () => {
         const newItems = items.filter(item => item.id !== id);
         setItems(newItems);
     };
-    const handleDeleteWithSplice = (index:number) => {
-        // Use splice to remove the item at the given index
-        const newTodos = [...items];
-        newTodos.splice(index, 1);
-        setItems(newTodos);
-    };
+    // const handleDeleteWithSplice = (index:number) => {
+    //     // Use splice to remove the item at the given index
+    //     const newTodos = [...items];
+    //     newTodos.splice(index, 1);
+    //     setItems(newTodos);
+    // };
 
     return (
         <div>
